@@ -1,0 +1,15 @@
+using sysbus
+mach create "STM32F401_Arm"
+machine LoadPlatformDescription @platforms/boards/stm32f4_discovery.repl
+
+# logLevel 3 sysbus.flash_controller
+# logLevel 3 sysbus.rcc
+# logLevel 3 sysbus.timer2
+# logLevel 3 sysbus.usart2
+# logLevel 3 sysbus
+
+emulation CreateServerSocketTerminal 1235 "external_uart"
+connector Connect sysbus.usart2 external_uart
+
+sysbus LoadELF @f:/test/RoboticArmProject/STM32_Firmware/Release/RoboticArmController2.elf
+start
