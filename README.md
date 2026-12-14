@@ -43,6 +43,8 @@ The proposed system follows a layered architecture consisting of the User Interf
 
 ### System Architecture Diagram
 
+![System Architecture](Documentation/images/system_architecture.png)
+
 ## 4. Hardware and Software Technologies
    
 | Component | Specification |
@@ -91,6 +93,9 @@ The PID controller consists of:
 - Proportional (P) control.
 - Integral (I) control.
 - Derivative (D) control.
+
+
+![System Architecture](Documentation/images/PID.png)
 
 ### 5.3 UART Communication
 
