@@ -43,7 +43,8 @@ The proposed system follows a layered architecture consisting of the User Interf
 
 ### System Architecture Diagram
 
-
+## 4. Hardware and Software Technologies
+   
 | Component | Specification |
 |---|---|
 | Microcontroller | STM32F401RE |
